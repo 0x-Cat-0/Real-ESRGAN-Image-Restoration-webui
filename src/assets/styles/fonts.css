@@ -1,0 +1,90 @@
+/* 示例：声明字体 */
+@font-face {
+  font-family: 'CustomFont';
+  src: url('../fonts/qd.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* 可以添加更多字体声明 */
+
+/* 在字体声明后添加全局样式 */
+body {
+  font-family: 'CustomFont', sans-serif;
+  font-size: 18px;  /* 基础字体大小 */
+}
+
+h1 {
+  font-family: 'CustomFont', sans-serif;
+  font-size: 42px !important;  /* 大标题 */
+}
+
+h2 {
+  font-family: 'CustomFont', sans-serif;
+  font-size: 36px !important;  /* 次级标题 */
+}
+
+h3 {
+  font-family: 'CustomFont', sans-serif;
+  font-size: 28px !important;  /* 三级标题 */
+}
+
+h4, h5, h6 {
+  font-family: 'CustomFont', sans-serif;
+  font-size: 22px !important;
+}
+
+.ant-btn {
+  font-family: 'CustomFont', sans-serif !important;
+  font-size: 16px !important;
+}
+
+.ant-input {
+  font-family: 'CustomFont', sans-serif !important;
+  font-size: 16px !important;
+}
+
+.ant-modal-title {
+  font-family: 'CustomFont', sans-serif !important;
+  font-size: 24px !important;
+}
+
+.ant-message {
+  font-family: 'CustomFont', sans-serif !important;
+  font-size: 16px !important;
+}
+
+/* 表格内容 */
+.ant-table {
+  font-size: 16px !important;
+}
+
+/* 导航菜单 */
+.menu-item {
+  font-size: 18px !important;
+}
+
+/* 标签文字 */
+.ant-tag {
+  font-size: 14px !important;
+}
+
+/* 表单标签 */
+.ant-form-item-label > label {
+  font-size: 16px !important;
+}
+
+/* 下拉菜单 */
+.ant-select-dropdown {
+  font-size: 16px !important;
+}
+
+/* 分页器 */
+.ant-pagination {
+  font-size: 16px !important;
+}
+
+/* 复选框文字 */
+.ant-checkbox-wrapper {
+  font-size: 16px !important;
+} 
